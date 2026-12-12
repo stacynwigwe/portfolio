@@ -5,103 +5,21 @@ kind: "Analytics project · Looker Studio"
 permalink: /projects/pisa/
 ---
 
-*Interactive Dashboard built in Looker Studio*
+An interactive Looker Studio dashboard for comparing educational outcomes across countries, subjects and years using OECD PISA data.
 
-## Overview  
-This project examines student achievement across **Math, Reading, and Science** using OECD’s PISA dataset.  
-The dashboard visualizes country performance, gender differences, and long-term trends across global education systems.
+[Open interactive dashboard](https://lookerstudio.google.com/reporting/1768b7a9-8875-4f71-a1b7-b01d68bcba11) · [Dashboard PDF]({{ '/pisa-performance/PISA_Global_Performance_Explorer.pdf' | relative_url }}) · [Dataset]({{ '/pisa-performance/OECD_PISA_data_clean.xlsx' | relative_url }})
 
-The goal is to create a **clean, recruiter-ready visualization** that evaluates educational outcomes using interactive analytics.
+## Analysis approach
+I cleaned and structured the dataset in Excel around country, year, gender group, subject and score. In Looker Studio, I built five views to support comparisons:
 
----
+- Global summary indicators
+- Score trends over time
+- Country comparisons by subject
+- Gender differences by country
+- Subject and year heatmap
 
-## Objectives  
-- Analyze global student performance across core subjects  
-- Compare **gender performance (Boy/Girl/Total)**  
-- Track **trends over time** across countries  
-- Visualize **subject-level differences**  
-- Provide insights into achievement gaps and stability  
+## Observations
+In my analysis, mathematics showed a wide spread between countries, science appeared relatively stable over time, and girls outperformed boys in reading in many countries. These observations depend on the selected data and filters.
 
----
-
-## Dataset  
-Source: *OECD PISA – Public Dataset*  
-Fields include:  
-- **Country**  
-- **Year**  
-- **Group** (Boy, Girl, Total)  
-- **Subject** (Math, Reading, Science)  
-- **Score**
-
----
-
-## Visualizations Included  
-
-### **1. Global KPI Overview**  
-- Average Score (All Countries)  
-- Highest-Performing Country  
-- Gender Gap (Boy – Girl)  
-- Number of Records  
-
----
-
-### **2. Score Trends Over Time**  
-Line chart showing how boys, girls, and total groups change across years.
-
----
-
-### **3. Country Comparison by Subject**  
-Clustered bar chart comparing science, math, and reading across countries.
-
----
-
-### **4. Boys vs Girls by Country**  
-Vertical bar chart highlighting gender-based achievement differences for selected years.
-
----
-
-### **5. Subject Comparison Heatmap (Year × Subject)**  
-Pivot-style heatmap showing average performance in:  
-- Math  
-- Reading  
-- Science  
-
-Across years.
-
----
-### **Here are the links to key files from the PISA Performance Analysis:**
-
-[View Dashboard PDF]({{ '/pisa-performance/PISA_Global_Performance_Explorer.pdf' | relative_url }})
- 
-[View Looker Studio Dashboard](https://lookerstudio.google.com/reporting/1768b7a9-8875-4f71-a1b7-b01d68bcba11)
-
-[Download Dataset (XLSX)]({{ '/pisa-performance/OECD_PISA_data_clean.xlsx' | relative_url }})
-
----
-
-## Files  
-- `OECD PISA data clean .xlsx`  
-- `PISA_Global_Performance_Explorer.pdf`
-- README  
-
----
-
-## Key Insights  
-
-- Math shows the largest performance spread between the highest and lowest scoring nations.  
-- Science remains the most stable subject across years.  
-- Reading shows strong gender effects, with girls outperforming boys in many countries.  
-- The dashboard provides a clear, interactive way to examine global educational patterns.
-
----
-
-## Tools Used  
-- Looker Studio  
-- Excel (Data Cleaning)  
-- GitHub  
-- Markdown Documentation  
-
----
-
-## Conclusion  
-This project demonstrates the ability to clean messy datasets, structure them for analytics, and build a polished dashboard that uncovers meaningful global educational patterns.
+## Tools
+Looker Studio, Excel and GitHub.
