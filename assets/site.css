@@ -23,7 +23,7 @@ h2{font-size:clamp(2rem,3vw,3rem);margin-bottom:.9em}
 .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:2rem}
 .grid a,.row{color:inherit;font-size:1rem}
 .grid a{border-top:2px solid #176662;padding-top:1rem}
-.grid span:after,.row:after{content:"↗";float:right;font-size:1.35rem;color:#00615f}
+.grid span:after,.row:after{content:"";width:.65rem;height:.65rem;border-top:2px solid;border-right:2px solid;margin:.45rem;transform:rotate(45deg);float:right;font-size:1.35rem;color:#00615f}
 h3{font-size:1.7rem;margin:.45em 0}
 .row{display:grid;grid-template-columns:26% 1fr auto;gap:4%;padding:1.8rem 0;align-items:baseline}
 .row h3{margin-top:0}
