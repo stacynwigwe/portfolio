@@ -5,70 +5,27 @@ kind: "Professional project · WGU · Retrospective framework"
 permalink: /organizational-readiness/
 ---
 
-## Project Overview
-This case study demonstrates how structured communication and change enablement drive successful system adoption across large, distributed environments.  
+## Context and role
+As a Teachers College program mentor at WGU, I supported student teachers during the rollout of Banner self-service readiness tools, including the What-If Analysis and Field Experience Checklist.
 
-Drawing from my work in higher education student success, I developed an **_Organizational Readiness Framework_** to prepare student-teachers, our end users, for a major update in the Student Information System (Banner) that introduced a self-service “What-If Analysis” and Field Experience Checklist.
+## Challenge
+Students needed clear guidance on field experience prerequisites, including certification exams and background clearance, and on how to use the new system.
 
-The initiative aimed to improve **transparency, engagement,** and **ownership** for students completing field experience requirements, while aligning stakeholders across advising, IT, and program leadership.
+## Activities performed during rollout
+I supported students through mentoring conversations, readiness guidance, walkthroughs and follow-up. I developed resources for my own mentoring practice; mentors also developed and shared resources with one another. These activities helped students navigate requirements and the system change.
 
----
+## Retrospective organizational readiness framework
+I subsequently organized lessons from that experience into a six-stage framework for future change initiatives. The framework is my retrospective synthesis, rather than an official WGU rollout plan or a claim that I led the enterprise implementation.
 
-## The Challenge
-Students often reached the final stage of their programs underprepared for fieldwork due to limited visibility into prerequisites such as certification exams, background checks, and fingerprinting.  
-This lack of clarity caused delays in graduation and frustration among both students and mentors.
+1. Discovery and alignment: identify user barriers and clarify the change.
+2. Current-state mapping: identify readiness gaps and communication needs.
+3. Future-state design: plan guidance and consistent messaging.
+4. Configuration and testing: recommend scenario-based validation with system owners.
+5. Change enablement: prepare resources, walkthroughs and follow-up.
+6. Continuous improvement: gather feedback and refine support.
 
-The introduction of the Field Experience Readiness page within the SIS was designed to solve this, but success depended on more than technology. It required proactive communication, user education, and guided adoption.
-
----
-
-## The Framework
-
-### 1. Discovery and Alignment
-* Identified recurring student barriers to completing field experience requirements on time.  
-* Partnered with leadership to clarify the checklist’s purpose and timeline for rollout.  
-* Defined success metrics around adoption rate, student readiness, and mentor feedback.
-
----
-
-### 2. Current State Mapping
-* Documented the existing student journey from program start to field experience entry.  
-* Highlighted communication gaps between students, mentors, and the field experience department.  
-* Mapped points of confusion that caused delays in exam scheduling and background clearance.
-
----
-
-### 3. Future State Design
-* Designed a readiness model that embedded proactive communication earlier in the program lifecycle.  
-* Helped outline mentor talking points and visuals for walking students through the new page/checklist.  
-* Collaborated with cross-functional teams to ensure consistent messaging across emails, calls, and student portals.
-
----
-
-### 4. Configuration and Testing
-* Participated in internal preview sessions of the new system interface.  
-* Tested common student scenarios to ensure visibility of checklist items reflected real-time progress data.  
-* Gathered feedback from mentors and student pilot users to identify navigation or terminology issues.
-
----
-
-### 5. Change Enablement and Training
-* Developed communication scripts, email templates, and walkthrough guides for student mentoring sessions.  
-* Hosted one-on-one and group mentoring calls to explain the system change, its benefits, and actions required.  
-* Reinforced key deadlines and ensured students completed prerequisite steps (e.g., fingerprinting, testing) to activate checklist visibility.
-
----
-
-### 6. Continuous Improvement
-* Monitored post-launch engagement and student reactions through mentoring notes and follow-up sessions.  
-* Shared anecdotal evidence of improved readiness and reduced confusion with leadership.  
-* Recommended additional data visibility for mentors to further enhance completion tracking.
-
----
-
-## Feedback after launch
-
-Mentors reported smoother term transitions. Students described taking more ownership of their milestones. These observations came from mentoring conversations and follow-up sessions.
+## Evidence and limitations
+This case study demonstrates frontline adoption support and retrospective framework design. No quantified adoption or graduation improvement is claimed.
 
 ## Visual Concepts
 
