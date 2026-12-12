@@ -9,16 +9,13 @@ title: Strategy, Systems & Transformation
 <h1>I bring <em>clarity to chaos</em> by turning complexity into something people can use.</h1>
 <a class="button" href="#work">Explore selected work ↓</a>
 </div>
-<svg viewBox="0 0 440 440" aria-hidden="true" fill="none">
-<circle cx="220" cy="220" r="210" fill="#e1e9e1"/>
-<circle cx="293" cy="140" r="69" fill="#c3764d"/>
-<clipPath id="disc"><circle cx="220" cy="220" r="210"/></clipPath>
-<g clip-path="url(#disc)" stroke="#075256" stroke-width="2">
-{% for i in (0..58) %}
-<path transform="translate(0 {{ i | times: 6 }})" d="M-20 120 C140 -260 232 374 470 -60"/>
-{% endfor %}
-</g></svg>
+<div class="hero-profile"><p class="label">Stacy Nwigwe</p><h2>Connecting people, processes and technology.</h2><p>Business analysis, organizational change, educational strategy and digital solutions.</p><a href="#about">About me →</a></div>
 </div>
+<section id="about">
+<h2>About me</h2>
+<p>I work across education, business analysis and technology, translating complex requirements into practical workflows, learning experiences and digital solutions. My experience spans K–12 education, higher education operations, enterprise technology and independent consulting.</p>
+<p>My academic background includes an Educational Specialist degree in Curriculum Instruction Management and Administration, a master’s in Curriculum, Instruction and Technology, a master’s in Music Business and Entertainment Industries, and a bachelor’s in Applied Professional Studies with a focus on computer studies and business administration.</p>
+</section>
 <section id="practice">
 <h2>Practice areas</h2>
 <div class="grid">
