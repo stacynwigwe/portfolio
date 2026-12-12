@@ -1,24 +1,9 @@
 ---
-title: "System Implementation Framework: Translating User Needs into Technology"
-slug: "portfolio/systems-implementation"
-description: "A six-phase framework for bridging the gap between technical systems and user adoption across enterprise environments. Rooted in SIS and PPM implementations, this project illustrates how human-centered design improves efficiency and engagement."
-tags:
-  - Systems Implementation
-  - Business Analysis
-  - ERP
-  - PPM
-  - SIS
-  - Change Enablement
-  - Process Mapping
-  - Workflow Design
-  - Portfolio Project
+layout: default
+title: "District Technology Adoption & Implementation"
+kind: "Retrospective framework · BCPS"
+permalink: /systems-implementation/
 ---
-
-[🔙 Back to Portfolio](https://stacynwigwe.github.io/portfolio/)
----
-🔙 **Return to [Main Data Projects Hub](https://stacynwigwe.github.io/portfolio/projects/)**  
-
-# District Tech Adoption & Implementation Framework, _formerly Systems Implementation Framework (BCPS)_
 
 ## Project Overview
 This case study illustrates my approach to bridging the gap between technical systems and user adoption across enterprise environments. Drawing from real world experiences in Student Information Systems and Portfolio and Project Management platforms, I developed a repeatable framework that aligns user needs, workflows, and data integrity.
@@ -71,7 +56,7 @@ This project explores a practical approach that ensures
 * Adjust training based on adoption signals and help desk patterns
 
 > *Want to see how this framework scales at an organizational level?*  
-> Explore the [Organizational Readiness Framework →](portfolio/organizational-readiness)
+> Explore the [Organizational Readiness Framework →]({{ '/organizational-readiness/' | relative_url }})
 
 ---
 
@@ -81,13 +66,9 @@ This project explores a practical approach that ensures
 
 ---
 
-## Outcome
-This framework has been used to
-* reduce configuration errors through clearer requirement alignment  
-* improve user satisfaction during pilot rollouts  
-* create a reusable blueprint for future deployments in SIS and PPM contexts
+## What to evaluate
 
-By combining structured analysis with empathetic communication, teams gain confidence, clarity, and momentum. The result is a system that supports real work and earns user trust.
+Track configuration errors, feedback from pilot users and recurring support requests to decide where the rollout needs adjustment.
 
 ---
 
@@ -95,7 +76,7 @@ By combining structured analysis with empathetic communication, teams gain confi
 
 ### Visual 1: System Implementation Lifecycle
 
-![System Implementation Lifecycle](IMG_1708.jpeg)
+![System Implementation Lifecycle]({{ '/IMG_1708.jpeg' | relative_url }})
 
 _A single diagram that displays the six stages as a loop_
 
@@ -103,6 +84,5 @@ _A single diagram that displays the six stages as a loop_
 
 ### Visual 2: Translating Human Needs into Digital Systems
 
-![Translating Human Needs into Digital Systems](IMG_1713.png)
+![Translating Human Needs into Digital Systems]({{ '/IMG_1713.png' | relative_url }})
 *A two column relationship map that shows how user needs connect to system outcomes*
-
