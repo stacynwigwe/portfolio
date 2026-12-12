@@ -20,8 +20,8 @@ _Certifications_
 _Degrees_
 - EdS, Education Specialist Curriculum Instruction Management & Administration
 - MS, Curriculum Instruction & Technology 
-- MBEI, Master of Music Business 
-- BS, Computer Information Systems
+- MM, Music Business & Entertainment Industries 
+- BS, Applied Professional Studies (Computer Studies and Business Administration)
   
 ---
 
@@ -34,6 +34,9 @@ _Together, they tell a story of how thoughtful structure transforms both technol
 
 
 ## Professional work and retrospective frameworks
+
+- [Technology Request Process Modernization]({{ '/technology-request-modernization/' | relative_url }}) — BCPS professional experience and graduate proposal.
+- [Digital Solutions & Client Enablement]({{ '/virtual-sage-consulting/' | relative_url }}) — The Virtual Sage consulting experience.
 
 [WordPress tutoring site and additional CMS builds](https://github.com/stacynwigwe/web-project-portfolio#readme)
 
