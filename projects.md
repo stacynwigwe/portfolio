@@ -38,7 +38,7 @@ _Together, they tell a story of how thoughtful structure transforms both technol
 - [Technology Request Process Modernization]({{ '/technology-request-modernization/' | relative_url }}) — BCPS professional experience and graduate proposal.
 - [Digital Solutions & Client Enablement]({{ '/virtual-sage-consulting/' | relative_url }}) — The Virtual Sage consulting experience.
 
-[WordPress tutoring site and additional CMS builds](https://github.com/stacynwigwe/web-project-portfolio#readme)
+[WordPress tutoring site and additional CMS builds](https://stacynwigwe.github.io/web-project-portfolio/)
 
 
 Before diving into my analytics and visualization projects, I also apply systems thinking to enterprise-scale environments.  
