@@ -1,0 +1,49 @@
+*{box-sizing:border-box}
+body{margin:0;background:#faf7f0;color:#294849;font:1.08rem/1.65 system-ui,sans-serif;overflow-wrap:anywhere}
+nav,main,footer div{width:min(88%,1180px);margin:auto}
+header,section,.row{border-bottom:1px solid #c4cec6}
+nav,footer div{display:flex;align-items:center;gap:2rem;padding:1.4rem 0;flex-wrap:wrap}
+a{color:#00615f;text-underline-offset:.22em}
+nav a,.row,.grid a,.button{text-decoration:none}
+a:hover,h3:hover,.grid a:hover h3,.row:hover h3{text-decoration:underline}
+:focus-visible{outline:3px solid #b56032;outline-offset:5px}
+.skip{position:absolute;left:-200vw}
+.skip:focus{left:1rem;background:white}
+.brand,h1,h2,h3{font:normal 2rem/1.12 Georgia,serif;color:#083b40;letter-spacing:-.035em;margin:0}
+.brand,footer h2{margin-right:auto}
+nav{font-size:.96rem}
+.hero{display:grid;grid-template-columns:1.5fr 1fr;align-items:center;gap:5%;padding:6vw 0;border-bottom:1px solid #c4cec6}
+.hero svg{width:100%}
+.label,small,.grid span{font:600 .79rem/1.6 system-ui;letter-spacing:.12em;text-transform:uppercase;color:#90502e}
+h1{font-size:clamp(2.45rem,4.6vw,4rem);margin:.4em 0}
+em{color:#00706b}
+.button{display:inline-block;background:#073f43;color:white;padding:.85rem 1.45rem;border-radius:4px;margin:1rem 0;font-size:1rem}
+section,article{padding:4rem 0}
+h2{font-size:clamp(2rem,3vw,3rem);margin-bottom:.9em}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:2rem}
+.grid a,.row{color:inherit;font-size:1rem}
+.grid a{border-top:2px solid #176662;padding-top:1rem}
+.grid span:after,.row:after{content:"↗";float:right;font-size:1.35rem;color:#00615f}
+h3{font-size:1.7rem;margin:.45em 0}
+.row{display:grid;grid-template-columns:26% 1fr auto;gap:4%;padding:1.8rem 0;align-items:baseline}
+.row h3{margin-top:0}
+article{max-width:760px;margin:auto}
+article h2{margin:1.3em 0 .5em;font-size:2rem}
+article h3{margin-top:1.4em}
+img{max-width:100%;height:auto}
+hr{border:0;border-top:1px solid #c4cec6;margin:2rem 0}
+table{display:block;overflow:auto}
+td,th{padding:.5rem;border-bottom:1px solid #c4cec6}
+footer{background:#073f43;padding:2rem 0}
+footer a,footer h2{color:white;margin-bottom:0}
+@media(max-width:950px){.grid{grid-template-columns:1fr 1fr}}
+@media(max-width:720px){
+nav,footer div{gap:1rem;font-size:.9rem}
+.brand,footer h2{width:100%}
+.hero,.grid,.row{display:block}
+.hero,section,article{padding:2.5rem 0}
+.hero svg{display:block;width:60%;margin:1rem auto 0}
+.grid a{display:block;margin-top:1.5rem}
+.row h3{margin-top:.6rem}
+.row:after{display:none}
+}

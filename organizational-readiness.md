@@ -1,16 +1,9 @@
 ---
 layout: default
-title: "Organizational Readiness Framework"
-description: "A structured communication and change enablement model designed to prepare users for new system rollouts. Built from my experience guiding student readiness for a major SIS update at WGU."
-permalink: /portfolio/organizational-readiness
-tags: [portfolio, systems, change-enable­ment, organizational-readiness, framework, WGU, education, user-adoption]
+title: "Educator Readiness & Success Enablement"
+kind: "Professional project · WGU · Retrospective framework"
+permalink: /organizational-readiness/
 ---
-
-
-[🔙 Back to Portfolio](https://stacynwigwe.github.io/portfolio/)
----
-🔙 **Return to [Main Data Projects Hub](https://stacynwigwe.github.io/portfolio/projects/)**
-# Educator Readiness & Success Enablement Framework, _formerly Organizational Readiness Framework (WGU)_
 
 ## Project Overview
 This case study demonstrates how structured communication and change enablement drive successful system adoption across large, distributed environments.  
@@ -73,19 +66,15 @@ The introduction of the Field Experience Readiness page within the SIS was desig
 
 ---
 
-## Outcome
-The initiative increased student confidence and self-management, reducing delays caused by missed prerequisites and fostering more proactive planning behavior.  
-Mentors reported smoother term transitions, while students expressed greater ownership over their academic and field experience milestones.
+## Feedback after launch
 
-By using a structured readiness framework rooted in empathy and communication, this project turned a system update into a meaningful shift in user behavior, strengthening trust between students, mentors, and institutional leadership.
-
----
+Mentors reported smoother term transitions. Students described taking more ownership of their milestones. These observations came from mentoring conversations and follow-up sessions.
 
 ## Visual Concepts
 
 ### Visual 1: Organizational Readiness Lifecycle
 
-![Organizational Readiness Lifecycle](systems-implementation-framework.jpg)
+![Organizational Readiness Lifecycle]({{ '/systems-implementation-framework.jpg' | relative_url }})
 
 *A six-stage loop diagram illustrating readiness as an ongoing process*
 
@@ -93,6 +82,6 @@ By using a structured readiness framework rooted in empathy and communication, t
 
 ### Visual 2: Empowering Users Through System Transparency
 
-![Empowering Users Through System Transparency](IMG_1717.png)
+![Empowering Users Through System Transparency]({{ '/IMG_1717.png' | relative_url }})
 
 *A two-column map showing how communication translates into confidence and adoption*

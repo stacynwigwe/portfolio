@@ -1,15 +1,10 @@
 ---
 layout: default
-title: PISA Global Performance Explorer
+title: "PISA Global Performance Explorer"
+kind: "Analytics project · Looker Studio"
 permalink: /projects/pisa/
 ---
 
-[🔙 Back to Portfolio](https://stacynwigwe.github.io/portfolio/)
----
-🔙 **Return to [Main Data Projects Hub](https://stacynwigwe.github.io/portfolio/projects/)** 
----
-
-# PISA Global Performance Explorer  
 *Interactive Dashboard built in Looker Studio*
 
 ## Overview  
@@ -76,11 +71,11 @@ Across years.
 ---
 ### **Here are the links to key files from the PISA Performance Analysis:**
 
-[View Dashboard PDF](pisa-performance/PISA_Global_Performance_Explorer.pdf)
+[View Dashboard PDF]({{ '/pisa-performance/PISA_Global_Performance_Explorer.pdf' | relative_url }})
  
 [View Looker Studio Dashboard](https://lookerstudio.google.com/reporting/1768b7a9-8875-4f71-a1b7-b01d68bcba11)
 
-[Download Dataset (XLSX)](https://raw.githubusercontent.com/stacynwigwe/portfolio/main/pisa-performance/OECD_PISA_data_clean.xlsx)
+[Download Dataset (XLSX)]({{ '/pisa-performance/OECD_PISA_data_clean.xlsx' | relative_url }})
 
 ---
 

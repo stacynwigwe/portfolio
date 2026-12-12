@@ -1,23 +1,16 @@
 ---
 layout: default
-title: Projects
+title: "Project directory"
+kind: "Strategy, Systems & Transformation"
 permalink: /projects/
 ---
-[🔙 Back to Portfolio](https://stacynwigwe.github.io/portfolio/)
----
 
-## Main Data Projects
-
-Welcome to my portfolio of **systems, strategy,** and **storytelling** in action.
-
----
-
-### Technical Skills
+## Technical Skills
 Python, SQL, Excel, Tableau, Power BI, Looker 
 
 ---
 
-### Education
+## Education
 
 _Certifications_
 - ClickUp Workspace Administrator Certification (2025)
@@ -40,20 +33,23 @@ _Together, they tell a story of how thoughtful structure transforms both technol
 ---
 
 
-### Enterprise Systems + Implementation Strategy
+## Professional work and retrospective frameworks
+
+[WordPress tutoring site and additional CMS builds](https://github.com/stacynwigwe/web-project-portfolio#readme)
+
 
 Before diving into my analytics and visualization projects, I also apply systems thinking to enterprise-scale environments.  
 
 This case study explores how I translate user needs into technology,  bridging the gap between business requirements, workflows, and technical configuration across platforms like SIS and PPM.
 
-**[System Implementation Framework →](systems-implementation.md)**  
+**[System Implementation Framework →]({{ '/systems-implementation/' | relative_url }})**  
 *A six-phase framework for aligning people, process, and platforms during system rollouts.*
 
 Following the System Implementation Framework, this next case study shifts focus from system design to user adoption. Change enablement is just as critical as configuration, it’s where strategy meets behavior. 
 
 This project explores how I helped prepare learners for organizational change by developing a framework that aligns communication, training, and readiness planning to drive confident adoption across teams.
 
-**[Organizational Readiness Framework →](organizational-readiness.md)**
+**[Organizational Readiness Framework →]({{ '/organizational-readiness/' | relative_url }})**
 *A people-centered approach to empowering users through system change.*
 
 Together, these systems-focused projects illustrate how I approach transformation from both a structural and human perspective.  
@@ -62,7 +58,7 @@ Together, these systems-focused projects illustrate how I approach transformatio
 
 This next section highlights how I translate that same systems thinking into data, turning information into insight through applied analytics.
 
-### BI + Data Project Experience
+## Academic projects · TripleTen
 BI Analyst Trainee @ TripleTen 
 
 During my time (~ 400 hours) in the Business Intelligence Analyst program at TripleTen, I honed my analytical and problem-solving skills, gaining proficiency in key tools such as SQL, Python, Excel, Tableau, and Power BI. This program provided me with the technical and business acumen needed to translate complex datasets into actionable insights that drive strategic decision-making.
@@ -78,12 +74,12 @@ During my time (~ 400 hours) in the Business Intelligence Analyst program at Tri
 - Applied SQL query skills to analyze large datasets from a new ride-sharing company, Zuber. Examined passenger preferences, competitor data, and the impact of weather on ride frequency, uncovering key patterns that informed strategic business decisions. 
 - Utilized SQL to extract data from 4 different related tables from customer sales databases using JOIN.
   
-**E-Commerce Transacational Logs**
+**E-Commerce Transactional Logs**
 - Analyzed raw transactional logs using Google Sheets to build a conversion funnel and conduct cohort analysis. Employed advanced spreadsheet techniques to track user activities, calculate conversion rates, and assess customer retention over time, providing insights that enhanced the company's online sales strategy.
 
   **[→ View Project Here](https://docs.google.com/spreadsheets/d/1gFRJsDhPg3X-Yp5uv9BPdlb41oMOjSzPyKxR64YUFks/edit?usp=sharing)**
   
-**Superstore Tableau Visualzation**
+**Superstore Tableau Visualization**
 - Used Tableau to create a series of data visualizations to increase a superstore’s profitability and avoid bankruptcy. Transformed complex data into intuitive visual insights that guided executive decision-making, focusing on profit and loss centers, ad spending, ROI, and average return rate.
 
   **[→ View Project Here](https://public.tableau.com/views/SavingSuperstoreProject_SNwigwe/ProfitLossbyRegionSubcategory?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)**
@@ -104,18 +100,18 @@ During my time (~ 400 hours) in the Business Intelligence Analyst program at Tri
 
   **[→ View Project Here](https://public.tableau.com/views/SuperstoreReturnsWorkbook/TotalSalesvsTotalReturnsbySub-Category?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)**
 
-### Looker Studio Project
+## Analytics · Looker Studio
 - **PISA Global Performance Explorer**  
   A multi-layer dashboard analyzing global educational outcomes, gender performance, and subject-level differences using OECD PISA data.  
-  [→ View Project Here](pisa-performance.md)
+  [→ View Project Here]({{ '/projects/pisa/' | relative_url }})
 
-### Power BI Project
+## Academic project · Power BI
 - **Shopify App Store Analysis**  
   A Power BI analysis of reviews, ratings, responsiveness, and performance patterns within the Shopify App Store ecosystem.  
-  [→ View Project Here](shopify-powerbi.md)
+  [→ View Project Here]({{ '/projects/shopify/' | relative_url }})
 
 ---
-## Product Experiments (Highlights)
+## Independent product concepts
 
 In addition to technical and analytics projects, I explore **systems thinking, storytelling,** and **product strategy** through independent experiments. These projects reflect how I connect creativity with data-driven insight.
 
@@ -127,16 +123,3 @@ In addition to technical and analytics projects, I explore **systems thinking, s
 **[Explore all Product Experiments Here →](https://stacynwigwe.github.io/product-experiments/)**
 
 ---
-
-## Connect
-
-If you’d like to explore collaboration or see how these data projects translate into organizational systems, you can reach me here:
-- 🌐 [stacynwigwe.github.io/portfolio](https://stacynwigwe.github.io/portfolio)
-- [LinkedIn](https://www.linkedin.com/in/stacy-nwigwe)  
-- ✉️ [stacynwigwe@icloud.com](mailto:stacynwigwe@icloud.com)
-
----
-
-> “I turn data into understanding, because clarity is how I serve.”  
-> — *Stacy Nwigwe*
-
